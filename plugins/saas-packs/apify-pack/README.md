@@ -1,6 +1,6 @@
 # Apify Skill Pack
 
-> 18 production-grade skills for web scraping, Actor development, and data extraction with the Apify platform
+> 19 production-grade skills for web scraping, Actor development, data extraction, and bounded X research with the Apify platform
 
 **What it does:** Gives Claude Code deep knowledge of Apify's entire ecosystem — the `apify-client` JS library, the `apify` Actor SDK, Crawlee crawlers (Cheerio, Playwright, Puppeteer), the Apify CLI, platform storage (datasets, key-value stores, request queues), webhooks, proxy management, and deployment workflows.
 
@@ -41,6 +41,12 @@
 | `apify-performance-tuning` | Crawler selection benchmarks, concurrency tuning, memory profiling, proxy rotation |
 | `apify-cost-tuning` | Compute unit math, memory right-sizing, proxy cost reduction, budget monitoring |
 | `apify-reference-architecture` | Standalone Actor, multi-Actor pipeline, full-stack integration patterns |
+
+### Actor Research Skills
+
+| Skill | What It Teaches |
+|-------|----------------|
+| `xquik-apify-x-research` | Bounded public X content and audience research with the Xquik Apify Actors |
 
 ## Key Concepts
 

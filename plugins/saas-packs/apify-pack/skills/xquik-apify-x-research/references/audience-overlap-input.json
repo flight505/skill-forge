@@ -1,0 +1,12 @@
+{
+  "twitterHandles": [
+    "public_account_a",
+    "public_account_b"
+  ],
+  "relation": "followers",
+  "maxItems": 100,
+  "maxItemsPerTarget": 50,
+  "outputMode": "compact",
+  "includeTargetMetadata": true,
+  "overlapMode": true
+}
