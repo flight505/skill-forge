@@ -9454,7 +9454,7 @@
     {
       "name": "apify-pack",
       "source": "./plugins/saas-packs/apify-pack",
-      "description": "Claude Code skill pack for Apify (18 skills)",
+      "description": "Claude Code skill pack for Apify (19 skills)",
       "version": "1.0.0",
       "category": "saas-packs",
       "keywords": [
@@ -9469,7 +9469,7 @@
         "url": "https://github.com/jeremylongshore"
       },
       "components": {
-        "skills": 18
+        "skills": 19
       },
       "verification": {
         "score": 79,

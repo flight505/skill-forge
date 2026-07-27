@@ -1,0 +1,12 @@
+{
+  "mode": "search",
+  "searchTerms": [
+    "\"AI agents\" since:YYYY-MM-DD until:YYYY-MM-DD"
+  ],
+  "maxItems": 50,
+  "outputVariant": "rich",
+  "fieldStyle": "camelCase",
+  "outputPreset": "nested",
+  "includeSearchTerms": true,
+  "queryType": "Latest + Top"
+}

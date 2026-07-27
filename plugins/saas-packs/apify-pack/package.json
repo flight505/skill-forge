@@ -1,7 +1,7 @@
 {
   "name": "@intentsolutionsio/apify-pack",
   "version": "1.0.0",
-  "description": "Claude Code skill pack for Apify - 18 skills covering web scraping, crawling, and data extraction automation",
+  "description": "Claude Code skill pack for Apify with 19 skills covering web scraping, crawling, data extraction, and bounded X research",
   "main": "README.md",
   "type": "module",
   "files": [
